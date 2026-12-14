@@ -1,8 +1,5 @@
-# Hydro Lodge | Electrical Impedance Tomography (EIT) Sensor
-Exploring electrical imaging as a tool for investigating plant root development.
-
 ## About the Project
-Hydro Lodge is an experimental sensor development project investigating Electrical Impedance Tomography (EIT) as a way to study structures and changes beneath the soil surface, with a particular interest in plant root development. The system uses electrical measurements collected through an array of electrodes to reconstruct spatial representations of conductivity within a soil-filled container. By comparing measurements over time, the project explores whether these changes can provide useful information about root development.
+An experimental sensor development project investigating Electrical Impedance Tomography (EIT) as a way to study structures and changes beneath the soil surface, with a particular interest in plant root development. The system uses electrical measurements collected through an array of electrodes to reconstruct spatial representations of conductivity within a soil-filled container. By comparing measurements over time, the project explores whether these changes can provide useful information about root development.
 
 ## The Technology
 Electrical Impedance Tomography (EIT) is an imaging technique that uses electrical measurements to estimate the internal conductivity distribution of an object. In this project, electrical signals are applied through selected electrodes, while voltage measurements are collected across other electrode combinations. These measurements are processed to reconstruct changes in conductivity within the container. Because soil, water, and plant roots have different electrical properties, EIT may offer a way to investigate changes associated with root growth without relying on conventional visual imaging.
