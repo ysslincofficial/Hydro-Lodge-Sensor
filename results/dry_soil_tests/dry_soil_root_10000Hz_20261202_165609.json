@@ -1,0 +1,22 @@
+{
+  "freq_hz": 10000,
+  "amp_mv": 100,
+  "label": "dry_soil_root",
+  "time": "20261202_165609",
+  "repeat": 1,
+  "n_readings": 504,
+  "wiring": null,
+  "geometry": {
+    "radius": 7.6,
+    "height": 15.0,
+    "ring_z": [
+      3.0,
+      7.5,
+      12.0
+    ],
+    "per_ring": 8,
+    "angle0_deg": 0.0,
+    "clockwise": false
+  },
+  "scan_seconds": 1198.7
+}
