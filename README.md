@@ -1,22 +1,23 @@
 # Hydro Lodge Sensor Research
 
-Part of the [Hydro Lodge project](https://github.com/ysslincofficial/Hydro-Lodge-App), which brings together indoor-growing resources, a companion app, community learning, and experimental sensing.
+This repository contains experimental Electrical Impedance Tomography (EIT) measurement and reconstruction software for investigating conductivity changes beneath the soil surface. It is one component of the [Hydro Lodge project](https://github.com/ysslincofficial/Hydro-Lodge-App); see its [project overview](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/PROJECT_OVERVIEW.md) for mission and related repositories.
 
-This repository investigates Electrical Impedance Tomography (EIT) as a way to study conductivity changes beneath the soil surface, with a particular interest in plant-root development. It contains measurement-acquisition code, experimental scan data, and reconstruction outputs. These conductivity reconstructions are not confirmed images of individually resolved roots; establishing what can be reliably inferred remains part of the research and validation work.
+## Workflow
 
-## What the repository contains
+1. Configure the electrode arrangement around the soil container.
+2. Use the acquisition scripts to collect measurements with the CN0565 EIT platform and associated hardware.
+3. Save baseline and subsequent scans for comparison.
+4. Run the finite-element reconstruction workflow to estimate conductivity distributions or changes.
+5. Export reconstructions as VTK files for visualization and comparison.
 
-- Measurement and scan-management scripts for the Analog Devices CN0565 EIT platform and associated hardware.
-- Experimental measurements from dry- and wet-soil tests.
-- Three-dimensional finite-element reconstruction workflows and VTK outputs for visualization.
-- Comparisons using different frequencies and regularization approaches, including Tikhonov, Kotre, and Gaussian methods.
+The repository includes scripts for integrated EIT operation, measurement acquisition, scan management, reconstruction, and VTK export. The `results/` directory contains experimental dry- and wet-soil scans and reconstructions.
 
-The hardware and software are experimental. Results depend on the setup, soil conditions, electrode configuration, and reconstruction assumptions; they should not be treated as validated root imaging.
+## Hardware and methods
 
-## Project context and related repositories
+The experimental setup uses the Analog Devices CN0565 EIT platform, an ADICUP3029 development board, and ADG2128 crosspoint switches, with configurable electrode arrangements supporting up to 24 channels. Reconstruction experiments include Tikhonov, Kotre, and Gaussian regularization approaches.
 
-See the [Hydro Lodge project gateway](https://github.com/ysslincofficial/Hydro-Lodge-App) for the overall mission, current status, app preview, related repositories, and support priorities. Sensor and companion-app integration is in development; this repository is a separate research component.
+Hardware setup and Python dependencies must be configured for the local system before running acquisition or reconstruction scripts. The repository does not include a single packaged application or integrated app deployment.
 
-## License
+## Interpretation
 
-Original Hydro Lodge project materials in this repository are governed by the single [Hydro Lodge project MIT License](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/LICENSE). Third-party software, data, and materials remain subject to their own terms.
+Reconstructions estimate conductivity distributions and changes. They are not confirmed images of individually resolved roots. Establishing whether and how reliably root structures can be distinguished remains part of the research and validation work.
