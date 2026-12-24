@@ -22,6 +22,10 @@ Hardware setup and Python dependencies must be configured for the local system b
 
 Reconstructions estimate conductivity distributions and changes. They are not confirmed images of individually resolved roots. Establishing whether and how reliably root structures can be distinguished remains part of the research and validation work.
 
+## Support this work
+
+Support the development of YSSL projects through [GitHub Sponsors](https://github.com/sponsors/ysslincofficial).
+
 ## License
 
 Original Hydro Lodge project materials are governed by the single [Hydro Lodge project MIT License](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/LICENSE). The license applies to materials YSSL Inc. owns or is authorized to license; third-party software, data, and materials remain subject to their own terms.
