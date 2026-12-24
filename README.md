@@ -1,6 +1,6 @@
 # Hydro Lodge Sensor Research
 
-This repository contains experimental Electrical Impedance Tomography (EIT) measurement and reconstruction software for investigating conductivity changes beneath the soil surface. It is one component of the [Hydro Lodge project](https://github.com/ysslincofficial/Hydro-Lodge-App); see its [project overview](https://github.com/ysslincofficial/Hydro-Lodge) for mission and related repositories.
+This repository contains experimental Electrical Impedance Tomography (EIT) measurement and reconstruction software for investigating conductivity changes beneath the soil surface. To see the project this is part of go to the [project overview](https://github.com/ysslincofficial/Hydro-Lodge) for mission and related repositories.
 
 ## Workflow
 
