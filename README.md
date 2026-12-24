@@ -1,34 +1,34 @@
-# Hydro Lodge Sensor Research
+# Overview
+Hydro Lodge Sensor is an experimental Electrical Impedance Tomography (EIT) research project investigating whether electrical measurements can reveal plant-root growth beneath soil. Using 24 electrodes arranged in three rings, the system collects 504 measurements per scan and reconstructs estimated three-dimensional conductivity changes.
 
-This repository contains experimental Electrical Impedance Tomography (EIT) software and measurements for investigating conductivity changes beneath soil. It is a research component of [Hydro Lodge](https://github.com/ysslincofficial/Hydro-Lodge), not a validated root-imaging product.
+## Purpose
+The project explores the possibilities and limitations of technology in agriculture, including observing underground plant growth without disturbing the soil. Its research has educational value and contributes to a broader knowledge base about plant development, growing conditions and regional agricultural resources.
 
-## Workflow
+## Relationship to Other Projects
+Hydro Lodge Sensor is a research component of Hydro Lodge, part of the Physical pillar of [YSSL Inc.](https://github.com/ysslincofficial/YSSL-Inc-Official). It provides experimental measurement and reconstruction research alongside the physical growing system and its supporting digital components.
 
-1. Configure the electrode arrangement around the soil container.
-2. Use the acquisition scripts to collect measurements with the CN0565 EIT platform and associated hardware.
-3. Save baseline and subsequent scans for comparison.
-4. Run the finite-element reconstruction workflow to estimate conductivity distributions or changes.
-5. Export reconstructions as VTK files for visualization and comparison.
+## Repository Contents
+Supporting development is organized across:
+- [Hydro Lodge](https://github.com/ysslincofficial/Hydro-Lodge): Central project overview and growing-system development.
+- [Hydro Lodge App](https://github.com/ysslincofficial/Hydro-Lodge-App): Companion application.
+- [Hydro Lodge Server](https://github.com/ysslincofficial/Hydrolodge-Server): Backend services and data management.
+- [Hydro Lodge General](https://github.com/ysslincofficial/Hydrolodge-General-Repo): Technical references and draft API schema.
+- [Hydro Lodge WordPress](https://github.com/ysslincofficial/HydroLodge-WordPress): Website development materials.
+- [Hydro Lodge WordPress Database](https://github.com/ysslincofficial/Hydrolodge-WordPress-Database): Database-related files.
 
-The repository includes scripts for integrated EIT operation, measurement acquisition, scan management, reconstruction, and VTK export. The `results/` directory contains experimental dry- and wet-soil scans and reconstructions.
+## Setup and Running
+Instructions extracted from the repository code using ChatGPT; these are not deployment instructions written or approved by the original development team. Install Python dependencies with `python -m pip install numpy scipy matplotlib pyadi-iio`. Run the simulation with `python cn0565_eit_runexample.py demo3d`. For hardware acquisition, connect the CN0565 and ADICUP3029, then run `python cn0565_measure.py --freq 10000 --label baseline` and repeat with `--label sample` after changing the pot state. The default 168-reading chunks require manual board resets when prompted. Reconstruct the scans with `python cn0565_recon_vtk.py path/to/baseline.npy path/to/sample.npy`. Open the generated VTK files in ParaView. Hardware acquisition may require setting the correct device URI with `--uri`.
 
-## Hardware and methods
+## Development Status
+The Northeastern University team demonstrated that EIT measurements can produce partial three-dimensional representations of root-related structures beneath soil, including measurable boundaries. Testing included soil-only baselines, ginger roots and green onions in dry and wet soil. The reconstructions are experimental conductivity estimates, not continuous or detailed images of individual roots; further validation and resolution improvements remain necessary.
 
-The experimental setup uses the Analog Devices CN0565 EIT platform, an ADICUP3029 development board, and ADG2128 crosspoint switches, with configurable electrode arrangements supporting up to 24 channels. Reconstruction experiments include Tikhonov, Kotre, and Gaussian regularization approaches.
+## Development Direction
+Development will expand the research into plant-growth measurement, visualization and educational applications. The longer-term direction is to build knowledge about plant development and regional growing conditions, informing resource planning and future industrial-scale aquaculture research within Hydro Lodge.
 
-Hardware setup and Python dependencies must be configured for the local system before running acquisition or reconstruction scripts. The repository does not include a single packaged application or integrated app deployment.
+## Licensing
+Original Hydro Lodge materials owned by or authorized for licensing by YSSL Inc. are governed by the [Hydro Lodge MIT License](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/LICENSE). Third-party materials remain subject to their respective terms.
 
-## Interpretation
+## Support
+Support helps advance EIT experimentation, research and future development of Hydro Lodge.
 
-Reconstructions estimate conductivity distributions and changes. They are not confirmed images of individually resolved roots. Establishing whether and how reliably root structures can be distinguished remains part of the research and validation work.
-
-## What support enables
-
-Support helps us run and document EIT soil experiments, improve acquisition and reconstruction workflows, and validate what conductivity measurements can reveal. The current reconstructions are not validated images of individual roots.
-
-We share what is working, what remains experimental, and what we are working toward.
-
-**[Sponsor YSSL on GitHub Sponsors](https://github.com/sponsors/ysslincofficial)** to support our company-level work. For partnership inquiries or other support arrangements, contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life).
-## License
-
-Original Hydro Lodge project materials are governed by the single [Hydro Lodge project MIT License](https://github.com/ysslincofficial/Hydro-Lodge-App/blob/main/LICENSE). The license applies to materials YSSL Inc. owns or is authorized to license; third-party software, data, and materials remain subject to their own terms.
+[Support YSSL Inc. on GitHub Sponsors](https://github.com/sponsors/ysslincofficial) or contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life).
